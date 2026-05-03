@@ -1,0 +1,17 @@
+<!-- Last modified: 2026-05-03 20:05 IST -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" role="img" aria-label="Demat charges comparison">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0b3d91" />
+      <stop offset="55%" stop-color="#1e40af" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)" />
+  <text x="64" y="110" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="48" font-weight="700">
+    Demat Charges Comparison
+  </text>
+  <text x="64" y="170" fill="#cbd5f5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="26">
+    letsthinkwise.com
+  </text>
+</svg>

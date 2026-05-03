@@ -1,0 +1,15 @@
+# dependencies / build
+/node_modules
+/.pnp*
+/.next/
+/out/
+/build/
+
+# misc
+*.log*
+.DS_Store
+npm-debug.log*
+.env*.local
+
+# IDE
+.idea/

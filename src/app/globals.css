@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Last modified: 2026-05-03 20:05 IST */
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-slate-50 text-ink antialiased;
+}
+
+.surface {
+  @apply rounded-3xl bg-white shadow-card ring-1 ring-slate-200;
+}
+
+.prose-soft p {
+  @apply text-[15px] leading-relaxed text-ink-muted;
+}
+
+.prose-soft h2 {
+  @apply mt-14 text-xl font-semibold tracking-tight text-ink md:text-2xl;
+}
+
+.prose-soft h3 {
+  @apply mt-8 text-lg font-semibold text-ink;
+}
